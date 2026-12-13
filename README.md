@@ -64,7 +64,7 @@ El notebook s'ha desenvolupat amb Python 3.12.7 i `RANDOM_STATE = 42`.
 3. Crear un entorn virtual i instal·lar les dependències:
 
    ```bash
-   python -m pip install -r requirements.txt
+   python -m pip install -r requeriments.txt
    ```
 
 4. Obrir el notebook:
