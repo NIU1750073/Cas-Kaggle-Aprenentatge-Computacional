@@ -1,9 +1,12 @@
-
 # Hotel Booking Demand: predicció de cancel·lacions de reserves hoteleres
 
 Projecte de l'assignatura Aprenentatge Computacional
 
 Enginyeria Informàtica, UAB, curs 2026-27.
+
+**Autors:**
+- Jordi Tulleuda Garcia (NIU 1750073)
+- Pau Mundó Roca (NIU 1750419)
 
 ---
 
